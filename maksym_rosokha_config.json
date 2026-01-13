@@ -1,0 +1,61 @@
+{
+  "timeout": 2,
+  "days": {
+    "Monday": {
+      "interval": 5,
+      "urls": [
+        "https://www.youtube.com",
+        "https://www.github.com"
+      ]
+    },
+    "Tuesday": {
+      "interval": 7,
+      "urls": [
+        "https://www.google.com",
+        "https://www.github.com",
+        "https://maksym.rosokha.com",
+        "http://192.168.0.200"
+      ]
+    },
+    "Wednesday": {
+      "interval": 4,
+      "urls": [
+        "https://www.facebook.com",
+        "https://www.linkedin.com"
+      ]
+    },
+    "Thursday": {
+      "interval": 10,
+      "urls": [
+        "https://www.google.com",
+        "https://www.github.com",
+        "https://www.linkedin.com"
+      ]
+    },
+    "Friday": {
+      "interval": 9.5,
+      "urls": [
+        "https://www.google.com",
+        "https://www.youtube.com",
+        "https://maksym.rosokha.com",
+        "https://www.linkedin.com"
+      ]
+    },
+    "Saturday": {
+      "interval": 13.4,
+      "urls": [
+        "https://www.youtube.com",
+        "https://www.github.com",
+        "https://www.linkedin.com"
+      ]
+    },
+    "Sunday": {
+      "interval": 6.6,
+      "urls": [
+        "https://www.linkedin.com",
+        "http://192.168.0.200"
+      ]
+    }
+  },
+  "log_history": "maksym_rosokha_log_history.txt"
+}
